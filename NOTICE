@@ -1,0 +1,9 @@
+DS TUTOR — Smart DS Tutor
+Copyright (c) 2026 Muhammad Ahmar (BSAI-A-25-33)
+BS Artificial Intelligence, Department of Computer Science, University of Layyah
+Project Supervisor: Hafiz Muhammad Arshad
+
+Bundled third-party libraries (offline use):
+- Three.js 0.160.0 (MIT) — assets/vendor/three.min.js
+- PDF.js 3.11.174 (Apache-2.0) — assets/vendor/pdf.min.js, pdf.worker.min.js
+- Fonts: Sora, Plus Jakarta Sans, JetBrains Mono, Poppins, Playfair Display (SIL OFL 1.1) — assets/fonts/
