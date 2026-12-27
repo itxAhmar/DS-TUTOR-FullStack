@@ -16,6 +16,12 @@
 
 Built with **vibe coding** — designed and developed with AI assistance, directed, tested and refined by Muhammad Ahmar.
 
+## Demo
+
+![DS TUTOR demo — login, home, playground, Real-World Lab, Hospital, Smart Quiz and About Me](screenshots/demo.gif)
+
+*10-second tour: Login → Home → Playground (3D + execution) → Real-World Lab → Hospital System → Smart Quiz → About Me. Also available as [demo.mp4](screenshots/demo.mp4).*
+
 ## Screenshots
 
 | Login | Home |
